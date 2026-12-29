@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Форма 3Д — студия 3Д-печати. Думаем, действуем, доставляем!">
+  <title>Форма 3Д — студия 3Д-печати</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="#home"><img src="assets/logo-forma-3d.jpeg" alt="Логотип Форма 3Д"><span>СТУДИЯ 3Д-ПЕЧАТИ</span></a>
+  <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+  <nav class="nav">
+    <a href="#home">Главная</a><a href="#services">Услуги и цены</a><a href="#products">Готовые изделия</a><a href="examples.html">Примеры заказов</a><a href="#advantages">Преимущества</a><a href="#contacts">Контакты</a>
+  </nav>
+  <a class="header-button" href="#contacts">Заказать <span>↗</span></a>
+  <a class="header-logo-right" href="#home" aria-label="Форма 3Д — на главную"><img src="assets/logo-forma-3d.jpeg" alt="Форма 3Д"></a>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-grid"></div><div class="hero-glow"></div>
+  <div class="hero-brand-mark" aria-label="Логотип студии Форма 3Д">
+    <img src="assets/logo-forma-3d.jpeg" alt="Форма 3Д — студия 3Д-печати">
+  </div>
+  <div class="hero-content">
+    <div class="eyebrow"><span></span> СТУДИЯ 3Д-ПЕЧАТИ</div>
+    <h1>Думаем.<br><em>Действуем.</em><br>Доставляем!</h1>
+    <p>Превращаем ваши идеи в реальные изделия. Индивидуальная 3Д-печать, моделирование и полезные вещи для дома.</p>
+    <div class="hero-actions"><a class="btn" href="#services">Посмотреть услуги <b>↗</b></a><a class="hero-link" href="#products">Наши изделия ↓</a></div>
+    <div class="hero-sign">Воплощаем ваши идеи в 3Д <span>♡</span></div>
+  </div>
+  <div class="hero-bottom"><span>ФОРМА 3Д</span><span>ИДЕЯ → МОДЕЛЬ → ГОТОВОЕ ИЗДЕЛИЕ</span><span>ОМСК · 3Д PRINTING</span></div>
+</section>
+
+<section class="services section" id="services">
+  <div class="section-top"><div class="kicker">01 / НАШИ ВОЗМОЖНОСТИ</div><div class="section-note">Актуальный прайс студии</div></div>
+  <h2>Услуги и <em>цены</em></h2>
+  <p class="lead">Выберите нужную услугу — поможем подобрать решение под вашу задачу.</p>
+  <div class="price-grid">
+    <article class="price-card material">
+      <div class="card-title"><span class="card-icon">◉</span><h3>Материалы и моделирование</h3></div>
+      <div class="price-row"><span>PLA</span><b>2,4 руб./г</b></div>
+      <div class="price-row"><span>PETG</span><b>2,2 руб./г</b></div>
+      <div class="price-row"><span>TPU</span><b>2,6 руб./г</b></div>
+      <div class="price-row"><span>Своя 3D-модель</span><b>0 руб.</b></div>
+      <div class="price-row"><span>По чертежу</span><b>250 руб./ч</b></div>
+      <div class="price-row"><span>Без чертежа <small>(по образцу, сложной детали и т. п.)</small></span><b>500 руб./ч</b></div>
+    </article>
+    <article class="price-card home-products" id="products">
+      <div class="card-title"><span class="card-icon">⌂</span><h3>Готовые изделия для дома</h3></div>
+      <div class="price-row"><span>Зажимы для пакетов <small>(набор 5 шт.)</small></span><b>120 руб.</b></div>
+      <div class="price-row"><span>Подставка для столовых приборов</span><b>350 руб.</b></div>
+      <div class="price-row"><span>Мыльница</span><b>180 руб.</b></div>
+      <div class="price-row"><span>Органайзер для косметики</span><b>500 руб.</b></div>
+      <div class="price-row"><span>Настенные крючки <small>(набор 4 шт.)</small></span><b>200 руб.</b></div>
+      <div class="price-row"><span>Подставка для телефона</span><b>250 руб.</b></div>
+    </article>
+    <article class="price-card custom">
+      <div class="card-title"><span class="card-icon">▣</span><h3>Индивидуальная 3Д-печать</h3></div>
+      <div class="price-row"><span>Печать по готовой модели</span><b>от 200 руб.</b></div>
+      <div class="price-row"><span>Печать по рисунку</span><b>от 500 руб.</b></div>
+      <div class="price-row"><span>Печать деталей и запчастей</span><b>от 300 руб.</b></div>
+      <div class="price-row"><span>Создание простой 3D-модели</span><b>300–700 руб.</b></div>
+      <div class="price-row"><span>Срочный заказ</span><b>+30%</b></div>
+    </article>
+    <article class="price-card delivery">
+      <div class="card-title"><span class="card-icon">▰</span><h3>Доставка и дополнительные услуги</h3></div>
+      <div class="price-row"><span>Самовывоз</span><b>бесплатно</b></div>
+      <div class="price-row"><span>СДЭК / Авито Доставка</span><b>оплачивает покупатель</b></div>
+      <div class="price-row"><span>Доставка по Омску</span><b>от 200 руб.</b></div>
+      <div class="price-row"><span>Упаковка</span><b>бесплатно</b></div>
+      <div class="price-row"><span>Консультация</span><b>бесплатно</b></div>
+    </article>
+  </div>
+  <p class="price-footnote">Стоимость отдельных заказов зависит от сложности, размера и параметров изделия. Итоговую цену согласуем перед началом работы.</p>
+</section>
+
+<section class="products-section section" id="products">
+  <div class="section-top"><div class="kicker">02 / ИДЕИ ДЛЯ ДОМА</div><div class="section-note">Полезные мелочи с характером</div></div>
+  <h2>Маленькие вещи — <em>большой комфорт</em></h2>
+  <div class="product-grid">
+    <article class="product-tile reveal">
+      <div class="product-photo"><img src="assets/clips-for-packages.jpeg" alt="Цветные зажимы для пакетов"></div>
+      <b>Зажимы для пакетов</b><small>Набор 5 шт. · 120 руб.</small>
+      <button type="button" class="details-button" data-product="clips">Подробнее ↗</button>
+    </article>
+    <article class="product-tile reveal">
+      <div class="product-photo"><img src="assets/wall-hooks.jpeg" alt="Настенные крючки"></div>
+      <b>Настенные крючки</b><small>Набор 4 шт. · 200 руб.</small>
+      <button type="button" class="details-button" data-product="hooks">Подробнее ↗</button>
+    </article>
+    <article class="product-tile reveal">
+      <div class="product-photo"><img src="assets/cosmetic-organizer.jpeg" alt="Органайзер для косметики"></div>
+      <b>Органайзер для косметики</b><small>500 руб.</small>
+      <button type="button" class="details-button" data-product="organizer">Подробнее ↗</button>
+    </article>
+    <article class="product-tile reveal">
+      <div class="product-photo"><img src="assets/phone-stand-generated.png" alt="Фиолетовая 3D-печатная подставка для телефона"></div>
+      <b>Подставка для телефона</b><small>250 руб.</small>
+      <button type="button" class="details-button" data-product="phone">Подробнее ↗</button>
+    </article>
+  </div>
+</section>
+<div class="product-modal" id="productModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" type="button" aria-label="Закрыть окно" data-close>×</button>
+    <img id="modalImage" src="" alt="">
+    <div class="modal-copy">
+      <div class="kicker">ИДЕИ ДЛЯ ДОМА / ФОРМА 3Д</div>
+      <h3 id="modalTitle"></h3><p id="modalDescription"></p>
+      <strong id="modalPrice"></strong>
+      <a class="btn modal-order" href="#contacts">Заказать изделие ↗</a>
+    </div>
+  </div>
+</div>
+
+<section class="offers section" id="advantages">
+  <div class="offer-card">
+    <div class="kicker">03 / ВЫГОДНЫЕ ЗАКАЗЫ</div><h2>Заказывать <em>приятно!</em></h2>
+    <div class="discount-row"><span>При заказе от 1 000 руб.</span><b>−15%</b></div>
+    <div class="discount-row"><span>Первый заказ</span><b>−10%</b></div>
+    <div class="handwritten">Ты придумываешь —<br>мы воплощаем! <span>♡</span></div>
+  </div>
+  <div class="advantages-card">
+    <div class="kicker">04 / ПОЧЕМУ МЫ</div><h2>Наши <em>преимущества</em></h2>
+    <div class="advantages-grid">
+      <div><i>♧</i><b>Бесплатная упаковка</b><small>Каждого заказа</small></div>
+      <div><i>✎</i><b>Изготовление по эскизам</b><small>Индивидуальный подход</small></div>
+      <div><i>◎</i><b>Специализация</b><small>На конкретных потребностях</small></div>
+      <div><i>➜</i><b>Удобное получение</b><small>Несколько способов доставки</small></div>
+      <div><i>%</i><b>Скидки</b><small>Для новых и постоянных клиентов</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="steps section">
+  <div class="kicker">05 / КАК МЫ РАБОТАЕМ</div><h2>От вашей идеи <em>до результата</em></h2>
+  <div class="step-grid">
+    <div><span>01</span><h3>Заявка</h3><p>Расскажите, что хотите создать, и поделитесь примером или чертежом.</p></div>
+    <div><span>02</span><h3>Расчёт</h3><p>Уточним детали, сроки и стоимость заказа.</p></div>
+    <div><span>03</span><h3>Печать</h3><p>Подготовим модель и изготовим ваше изделие.</p></div>
+    <div><span>04</span><h3>Получение</h3><p>Аккуратно упакуем и передадим удобным способом.</p></div>
+  </div>
+</section>
+
+<section class="contact-section" id="contacts">
+  <div class="contact-inner">
+    <div><div class="kicker light">06 / СВЯЗАТЬСЯ С НАМИ</div><h2>Есть идея?<br><em>Воплотим её вместе.</em></h2><p>Напишите нам — обсудим вашу задумку и поможем подобрать подходящий вариант 3Д-печати.</p></div>
+    <div class="contact-box"><h3>Оставить заявку</h3><form id="contactForm">
+      <label>Ваше имя<input name="name" required placeholder="Как к вам обращаться"></label>
+      <label>Телефон или мессенджер<input name="contact" required placeholder="Как с вами связаться"></label>
+      <label>Что хотите заказать?<textarea name="message" rows="3" placeholder="Опишите вашу идею"></textarea></label>
+      <button class="btn btn-light" type="submit">Подготовить заявку ↗</button><small>Форма пока демонстрационная — подключим отправку после того, как добавим ваши контакты.</small><p class="form-status" aria-live="polite"></p>
+    </form></div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <a class="footer-logo" href="#home">ФОРМА <b>3Д</b><small>Студия 3Д-печати</small></a>
+  <div class="footer-contacts">
+    <a href="tel:+79514139931">☎ <span>+7 951 413-99-31</span></a>
+    <a href="mailto:estepaleva1@gmail.com">✉ <span>estepaleva1@gmail.com</span></a>
+    <a href="https://vk.ru/club244249093" target="_blank" rel="noopener">ВК <span>Сообщество ВКонтакте ↗</span></a>
+  </div>
+  <a class="footer-order" href="#contacts">Оставить заявку ↗</a>
+  <div class="copyright">© 2026 Форма 3Д. Все права защищены.</div>
+</footer>
+<script src="script.js"></script>
+</body></html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Примеры изделий и индивидуальных заказов студии 3Д-печати Форма 3Д.">
+  <title>Примеры заказов — Форма 3Д</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .examples-hero{padding:90px 7% 55px;background:radial-gradient(ellipse at 50% 0%,#8d4dbb66,transparent 58%),#170b22;color:#fff;text-align:center}
+    .examples-hero h1{font-size:clamp(38px,6vw,72px);line-height:1.05;margin:18px 0}
+    .examples-hero h1 em{color:#d8a8ff}
+    .examples-hero p{max-width:620px;margin:0 auto;color:#d9c6e7;line-height:1.8;font-size:14px}
+    .examples-wrap{padding:65px 7% 85px;background:#faf7fc}
+    .examples-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:30px}
+    .example-card{overflow:hidden;border:1px solid #e8d8f1;border-radius:18px;background:#fff;box-shadow:0 12px 35px #39114d0c;transition:transform .25s,box-shadow .25s}
+    .example-card:hover{transform:translateY(-6px);box-shadow:0 18px 42px #39114d20}
+    .example-card img,.example-card video{width:100%;height:280px;object-fit:cover;display:block;background:#eee5f3}
+    .example-card video{object-fit:cover}
+    .example-copy{padding:19px 20px 22px}
+    .example-copy .tag{font-size:9px;letter-spacing:1.3px;color:#8d55ac;font-weight:800}
+    .example-copy h2{font-size:18px;margin:9px 0;color:#321442}
+    .example-copy p{font-size:12px;line-height:1.7;color:#75677e;margin:0}
+    .example-cta{margin:0 7% 70px;padding:35px;border-radius:22px;background:linear-gradient(120deg,#311344,#713b91);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .example-cta h2{margin:0 0 8px;font-size:27px}.example-cta p{margin:0;color:#e3cfee;font-size:12px;line-height:1.7}
+    .example-cta .btn{white-space:nowrap}
+    @media(max-width:850px){.examples-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:600px){.examples-grid{grid-template-columns:1fr}.example-card img,.example-card video{height:250px}.example-cta{margin:0 5% 50px;padding:25px;display:block}.example-cta .btn{display:inline-block;margin-top:18px}.examples-hero{padding:65px 6% 42px}}
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html"><img src="assets/logo-forma-3d.jpeg" alt="Логотип Форма 3Д"><span>СТУДИЯ 3D-ПЕЧАТИ</span></a>
+  <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+  <nav class="nav">
+    <a href="index.html">Главная</a>
+    <a href="index.html#services">Услуги и цены</a>
+    <a href="index.html#products">Готовые изделия</a>
+    <a href="examples.html" aria-current="page">Примеры заказов</a>
+    <a href="index.html#contacts">Контакты</a>
+  </nav>
+  <a class="header-button" href="index.html#contacts">Заказать <span>↗</span></a>
+  <a class="header-logo-right" href="index.html" aria-label="Форма 3Д — на главную"><img src="assets/logo-forma-3d.jpeg" alt="Форма 3Д"></a>
+</header>
+<main>
+  <section class="examples-hero">
+    <div class="kicker light">ГАЛЕРЕЯ / ФОРМА 3Д</div>
+    <h1>Идеи, которые<br><em>стали реальностью</em></h1>
+    <p>Здесь собраны примеры изделий, напечатанных на 3Д-принтере. Посмотрите, что можно создать для дома, подарка или под индивидуальную задачу.</p>
+  </section>
+  <section class="examples-wrap">
+    <div class="section-top"><div class="kicker">НАШИ РАБОТЫ</div><div class="section-note">Примеры 3Д-печати</div></div>
+    <h2>Примеры <em>заказов</em></h2>
+    <div class="examples-grid">
+      <article class="example-card">
+        <img src="assets/flexi-cat-order.webp" alt="Фиолетовая гибкая фигурка котика, напечатанная на 3Д-принтере">
+        <div class="example-copy"><div class="tag">ИНДИВИДУАЛЬНАЯ ПЕЧАТЬ</div><h2>Гибкая фигурка котика</h2><p>Декоративная подвижная фигурка с сегментированным хвостом. Яркий пример небольшого изделия, которое можно изготовить в выбранном цвете.</p></div>
+      </article>
+      <article class="example-card example-video-card">
+        <video controls playsinline preload="metadata" poster="assets/dinosaur-egg-poster.jpg">
+          <source src="assets/dinosaur-egg-order.mp4" type="video/mp4">
+          Ваш браузер не поддерживает воспроизведение видео.
+        </video>
+        <div class="example-copy"><div class="tag">ВИДЕО / ИНДИВИДУАЛЬНЫЙ ЗАКАЗ</div><h2>Яйцо динозавра</h2><p>Видео готового изделия — можно посмотреть, как выглядит и двигается напечатанная фигурка. Ролик сохранён на странице в формате MP4.</p></div>
+      </article>
+      <article class="example-card">
+        <img src="assets/phone-stand-generated.png" alt="Лавандовая подставка для телефона, напечатанная на 3Д-принтере">
+        <div class="example-copy"><div class="tag">ПОЛЕЗНЫЕ ИЗДЕЛИЯ</div><h2>Подставка для телефона</h2><p>Компактная настольная подставка для просмотра видео, чтения и повседневного использования.</p></div>
+      </article>
+      <article class="example-card">
+        <img src="assets/clips-for-packages.jpeg" alt="Цветные зажимы для пакетов">
+        <div class="example-copy"><div class="tag">ДЛЯ ДОМА</div><h2>Зажимы для пакетов</h2><p>Практичные зажимы для закрытия упаковок и поддержания порядка на кухне.</p></div>
+      </article>
+      <article class="example-card">
+        <img src="assets/wall-hooks.jpeg" alt="Белые настенные крючки">
+        <div class="example-copy"><div class="tag">ОРГАНИЗАЦИЯ ПРОСТРАНСТВА</div><h2>Настенные крючки</h2><p>Небольшие функциональные детали, которые помогают удобно организовать хранение.</p></div>
+      </article>
+      <article class="example-card">
+        <img src="assets/cosmetic-organizer.jpeg" alt="Бежевый органайзер для косметики">
+        <div class="example-copy"><div class="tag">ДЛЯ ДОМА</div><h2>Органайзер для косметики</h2><p>Настольный органайзер для средств ухода, косметики и небольших принадлежностей.</p></div>
+      </article>
+    </div>
+  </section>
+  <section class="example-cta">
+    <div><h2>Есть своя идея?</h2><p>Пришлите эскиз, фотографию или описание — обсудим изготовление вашего изделия.</p></div>
+    <a class="btn" href="index.html#contacts">Обсудить заказ ↗</a>
+  </section>
+</main>
+<footer class="site-footer">
+  <a class="footer-logo" href="index.html">ФОРМА <b>3Д</b><small>Студия 3Д-печати</small></a>
+  <div class="footer-contacts">
+    <a href="tel:+79514139931">☎ <span>+7 951 413-99-31</span></a>
+    <a href="mailto:estepaleva1@gmail.com">✉ <span>estepaleva1@gmail.com</span></a>
+    <a href="https://vk.ru/club244249093" target="_blank" rel="noopener">ВК <span>Сообщество ВКонтакте ↗</span></a>
+  </div>
+  <a class="footer-order" href="index.html#contacts">Оставить заявку ↗</a>
+  <div class="copyright">© 2026 Форма 3Д. Все права защищены.</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
